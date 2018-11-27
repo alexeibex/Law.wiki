@@ -1,4 +1,4 @@
-1. ### [Personal Jurisdiction](https://github.com/alexeibex/Law/wiki/Personal-Jurisdiction)
+1. ### Personal Jurisdiction
 * Defined: The ability of a court to exercise power over a particular ∆ or item of property. 
   * In Personam
   * In Rem
