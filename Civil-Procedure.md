@@ -7,7 +7,8 @@
        * Goals of FRCP - Fast, Efficient & Inexpensive Trial
 
 ## 1.2 Jurisdiction
-* Personal Jurisdiction - The ability of a court to exercise power over a particular ∆ or item of property. 
+### 1.2.1 Personal Jurisdiction 
+The ability of a court to exercise power over a particular ∆ or item of property. 
   * Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
   * Minimum Contacts Framework - Minimum contacts "consistent with traditional notions of fair play and substantial justice" _[International Shoe]_
     * General Jurisdiction
@@ -17,10 +18,9 @@
   * Quasi In Rem
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
-### 2. Subject Matter Jurisdiction
-* Defined: The ability of a court to hear specific types of cases.
+### 1.2.2 Subject Matter Jurisdiction
+The ability of a court to hear specific types of cases.
   * Diversity Jurisdiction §1332
-  *
   * Federal Question Jurisdiction
   * Removal Jurisdiction
   * Supplemental Jurisdiction
