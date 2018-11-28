@@ -47,25 +47,27 @@ The ability of a court to hear specific types of cases.
 4. ### Pleading
 5. ### Discovery
 
-# 3.0: Subject Matter Jurisdiction
+## 3.0: Subject Matter Jurisdiction
 `Every party needs a good theme! `
 
 Constitution has granted authority under Art. III §2
 -'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
 - Ambassadors, Public Ministers, Consuls
 - US Gov't is party
-- B/w a state and a citizen o
+- B/w a state and a citizen of another state/country
+- 
+
 `Necessary to get to court`
-## Diversity Jurisdiction - § 1332
+### Diversity Jurisdiction - § 1332
 #### Requires:
-### 1. Amount in Controversy
+#### 1. Amount in Controversy
    * Amount > $75,000
    * π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_
    * **Aggregation** of Claims
      * IF multiple (related/unrelated) claims by same π against single ∆ THEN aggregate requested costs of claims (No aggregation between separate ∆s)
      * IF multiple πs in suit against single ∆ THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
 #### AND
-### 2. Complete Diversity
+#### 2. Complete Diversity
    * No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_
       * Exception: If there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
       * Domicile = Actual Residence + Intent to Stay Indefinitely (Open Ended not necessarily permanent intent to remain)
@@ -73,10 +75,11 @@ Constitution has granted authority under Art. III §2
       * Corporate Domicile: § 1332(c)(1)
         * Anywhere incorporated OR principle place of Business
           * PPoB = "Nerve Center" 1 - HQ _Hertz_ (link)
+#### OR
 
-## Federal Question Jurisdiction - § 1331
+### Federal Question Jurisdiction - § 1331
 "...shall have original jurisdiction of all civil actions _arising under_ Constitution, laws, or treaties of United States"
-### 1. A sufficiently fed claim
+#### 1. A sufficiently fed claim
    * Well-pleaded Complaint Rule _Mottley_
       * Examine the claim by π only not possible defenses/rebuttals. π must be enforcing federal right
       * Federal issue must be part of πs minimally adequate complaint.
@@ -87,8 +90,8 @@ Constitution has granted authority under Art. III §2
      2. Federal issue is actually disputed
      3. Federal issue is substantial - "Importance of the issue to the federal system as a whole" _Gunn_
         * Federal Statute must create a private right of action in order to be a substantial federal question. _Merrell Dow_
-     4. Will not disturb state/federal issue.
-### 2. Burden is on the π...
+     4. Will not disturb state/federal balance.
+#### 2. Burden is on the π...
    * π must show that claim is either a federally provided private act OR includes an issue which rests on a substantial federal question
    * ∆ cannot take a π's state claim to federal court because the counter-claim is federal.
  
