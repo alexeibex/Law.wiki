@@ -1,36 +1,85 @@
 # Civil Procedure
-## 1.1 Overview
-   * Themes of Civil Procedure:
-     * Procedure as Policy - Procedure express the values of justice - **Fairness**
-     * Procedure as Strategy - Parties use procedure to achieve their goal - **Strategy**
-     * Procedure & Power - Beneficiaries of the rules to achieve goals - State v. Federal Rules of Civil Procedure. - **Due Process**
-       * Goals of FRCP - Fast, Efficient & Inexpensive Trial
 
-## 1.2: Jurisdiction
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
+
+# Overview
+<details>
+   <summary>1.1: Course Themes</summary>
+
+   * Procedure as Policy - Procedure express the values of justice - **Fairness**
+   * Procedure as Strategy - Parties use procedure to achieve their goal - **Strategy**
+   * Procedure & Power - Beneficiaries of the rules to achieve goals - State v. Federal Rules of Civil Procedure. - **Due Process**
+       * Goals of FRCP - Fast, Efficient & Inexpensive Trial
+   </details>
+
+
+   <details>
+       <summary>1.2: Jurisdiction Overview</summary>
+
 ### 1.2.1: Personal Jurisdiction 
 The ability of a court to exercise power over a particular ∆ or item of property. 
-  * Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
-  * Minimum Contacts Framework - Contacts "consistent with traditional notions of fair play and substantial justice" - _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
-    * General Jurisdiction
-      * ∆ has substantial enough contacts with the state such that any dispute can be litigated there. - _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
-    * Specific Jurisdiction
-      * PJ is based on contacts related to the specific dispute and arises out of a specific cause of action.
-    * Purposeful Availment
-      * Benefiting from state laws & protection. - _[World-Wide Volkswagen]_(Link)
-        1. State's interest in adjudicating the case
-        2. π interest in convenient and effective relief
-        3. interstate's judicial system's interest in efficient resolution
-        4. state's shared interest in substantive social policy
-    * Purposeful Direction
-      * Intending to sell products in the forum state. - _[J.McIntyre]_(tort claim against British manufacturer)
-    * Long-arm Statute
-      * Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)
+   1. Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
+   2. Minimum Contacts Framework - Contacts "consistent with traditional notions of fair play and substantial justice" - _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
+
+      <details>
+         <summary>General Jurisdiction</summary>
+
+        * ∆ has substantial enough contacts with the state such that any dispute can be litigated there. - _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
+      </details>
+
+      <details>
+         <summary>Specific Jurisdiction</summary>
+      
+        * PJ is based on contacts related to the specific dispute and arises out of a specific cause of action.
+      </details>
+
+   3. Purposeful Availment
+       <details>
+         <summary>Benefiting from state laws & protection. - _[World-Wide Volkswagen]_(Link)</summary>
+
+         1. State's interest in adjudicating the case
+         2. π interest in convenient and effective relief
+         3. interstate's judicial system's interest in efficient resolution
+         4. state's shared interest in substantive social policy
+        </details>
+
+   4. Purposeful Direction
+        <details>
+          <summary>Intending to sell products in the forum state. - _[J.McIntyre]_(tort claim against British manufacturer)</summary>
+
+        </details>
+   5. Long-arm Statute
+        <details>
+      <summary>Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)</summary>
+        </details>
    * Relevant Rules of Civil Procedure
+      <details>
+
       * Rule 4(k): PJ analysis in Federal Court
        * IF the claim arises under state law THEN apply the state long-arm statute.
        * IF claim arises under federal law THEN examine federal-long arm statute. IF exists THEN apply and determine if ∆ has minimum contacts with United States. 
          * IF no PJ in any state, π may sue in any district court
          * IF not apply state long-arm statute.
+
+       </details>
+
+   * Physical Presence - In Personam
+       * Establishes PJ - _[Burnham]_(Divorce Dispute)
+         * BUT Property presence does not establish PJ - _Shaffer_(Shares of Greyhound)
+   * Stream of Commerce - Plurality of decision _J.McIntyre_
+   * π must take adequate steps to ensure **notice and opportunity to be heard** - _Mullane_ (Judicial settlement of a common trust)
+     * Notice must be "reasonably calculated" under all the circumstances
+     * to appraise interested parties of the pendency of action
+     * and afford them an opportunity to be present any objections
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
 ### 1.2.2: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure#subject-matter-jurisdiction)
@@ -40,33 +89,60 @@ The ability of a court to hear specific types of cases.
   * Removal Jurisdiction
   * Supplemental Jurisdiction
 * Limitations on Subject Matter Jurisdiction by US Constitution & State Statutes
+    </details>
 
-### 1.2.3: Venue
+<details>
+<summary>1.3: Venue Overview</summary>
 * Defined: The designation of a proper geographic district in which to bring an action to court. 
+</details>
 
-4. ### Pleading
-5. ### Discovery
+<details>
+<summary>1.4: Pleading Overview</summary>
+* Defined: 
+</details>
+
+<details>
+<summary>1.5: Discovery Overview</summary>
+* Defined:
+</details>
+
+
+</details>
 
 ## 3.0: Subject Matter Jurisdiction
+
+<details>
+<summary>Subject Matter Jurisdiction</summary>
+
 `Every party needs a good theme! `
 ### 3.1: Sources:
-  * Constitution has granted authority under Art. III §2
-    * 'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
-    * Ambassadors, Public Ministers, Consuls 
-    * US Gov't is party
-    * B/w a state and a citizen of another state/country
+  | Constitution has granted authority under Art. III §2 | |
+  |---|---|
+  | Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty) | Admiralty |
+  | Ambassadors, Public Ministers, Consuls | Between different states
+  | US Gov't is party | Between citizens of different states
+  | B/w a state and a citizen of another state/country |  |
 
 `Necessary to get to court`
 ### 3.2: Diversity Jurisdiction - § 1332
 #### Requires:
+|     |     |
+| ------------- | ------------- |
+| Amount in Controversy  | >$75.001; π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_  |
+| Complete Diversity | No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_  |
+
 #### 1. Amount in Controversy
-   * Amount > $75,000
-   * π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_
-   * **Aggregation** of Claims
+<details>
+
+   <summary>Aggregation of Claims</summary>
+
      * IF multiple (related/unrelated) claims by same π against single ∆ THEN aggregate requested costs of claims (No aggregation between separate ∆s)
      * IF multiple πs in suit against single ∆ THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
-#### AND
+</details>
+
 #### 2. Complete Diversity
+<details>
+
    * No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_
       * Exception: If there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
       * Domicile = Actual Residence + Intent to Stay Indefinitely (Open Ended not necessarily permanent intent to remain)
@@ -74,6 +150,8 @@ The ability of a court to hear specific types of cases.
       * Corporate Domicile: § 1332(c)(1)
         * Anywhere incorporated OR principle place of Business
           * PPoB = "Nerve Center" 1 - HQ _Hertz_ (link)
+</details>
+
 #### OR
 
 ### 3.3: Federal Question Jurisdiction - § 1331
@@ -94,6 +172,7 @@ The ability of a court to hear specific types of cases.
    * π must show that claim is either a federally provided private act OR includes an issue which rests on a substantial federal question
    * ∆ cannot take a π's state claim to federal court because the counter-claim is federal.
  
+</details>
 
 
 
