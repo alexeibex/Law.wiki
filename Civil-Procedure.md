@@ -1,5 +1,17 @@
-1. ### Personal Jurisdiction
-* Defined: The ability of a court to exercise power over a particular ∆ or item of property. 
+# Civil Procedure
+## 1.1 Overview
+   * Themes of Civil Procedure:
+     * Procedure as Policy - Procedure express the values of justice - **Fairness**
+     * Procedure as Strategy - Parties use procedure to achieve their goal - **Strategy**
+     * Procedure & Power - Beneficiaries of the rules to achieve goals - State v. Federal Rules of Civil Procedure. - **Due Process**
+       * Goals of FRCP - Fast, Efficient & Inexpensive Trial
+
+
+
+1.2 ### Jurisdiction
+* Personal Jurisdiction - The ability of a court to exercise power over a particular ∆ or item of property. 
+  *Exertion of court over territorial power - _Pennoyer_
+
   * In Personam
   * In Rem
   * Quasi In Rem
