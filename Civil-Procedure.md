@@ -33,10 +33,10 @@ The ability of a court to exercise power over a particular ∆ or item of proper
          * IF not apply state long-arm statute.
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
-### 1.2.2: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/_edit#subject-matter-jurisdiction)
+### 1.2.2: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/subject-matter-jurisdiction)
 The ability of a court to hear specific types of cases.
-  * [Diversity Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/_edit#diversity-jurisdiction----1332)
-  * [Federal Question Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/_edit#federal-question-jurisdiction----1331)
+  * [Diversity Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/diversity-jurisdiction----1332)
+  * [Federal Question Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/federal-question-jurisdiction----1331)
   * Removal Jurisdiction
   * Supplemental Jurisdiction
 * Limitations on Subject Matter Jurisdiction by US Constitution & State Statutes
