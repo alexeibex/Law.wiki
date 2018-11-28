@@ -6,11 +6,9 @@
      * Procedure & Power - Beneficiaries of the rules to achieve goals - State v. Federal Rules of Civil Procedure. - **Due Process**
        * Goals of FRCP - Fast, Efficient & Inexpensive Trial
 
-
-
-1.2 ### Jurisdiction
+## 1.2 Jurisdiction
 * Personal Jurisdiction - The ability of a court to exercise power over a particular ∆ or item of property. 
-  *Exertion of court over territorial power - _Pennoyer_
+  *Exertion of court over territorial power - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
 
   * In Personam
   * In Rem
