@@ -11,7 +11,7 @@
      * Sub bullets
 </details>
 
-# Overview
+## 1.0: Overview
 <details>
    <summary>1.1: Course Themes</summary>
 
@@ -109,6 +109,10 @@ The ability of a court to hear specific types of cases.
 
 </details>
 
+## 2.0: Personal Jurisdiction
+1. Territorial Power Framework:
+   * A court cannot establish power over a ∆ outside of their physical territory - _Pennoyer_
+
 ## 3.0: Subject Matter Jurisdiction
 
 <details>
@@ -126,8 +130,8 @@ The ability of a court to hear specific types of cases.
 `Necessary to get to court`
 ### 3.2: Diversity Jurisdiction - § 1332
 #### Requires:
-|     |     |
-| ------------- | ------------- |
+| | |
+| ---| --- |
 | Amount in Controversy  | >$75.001; π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_  |
 | Complete Diversity | No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_  |
 
@@ -136,15 +140,18 @@ The ability of a court to hear specific types of cases.
 
    <summary>Aggregation of Claims</summary>
 
-     * IF multiple (related/unrelated) claims by same π against single ∆ THEN aggregate requested costs of claims (No aggregation between separate ∆s)
-     * IF multiple πs in suit against single ∆ THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
+  * IF multiple (related/unrelated) claims by same π against single ∆: 
+    * THEN aggregate requested costs of claims (No aggregation between separate ∆s)
+  * IF multiple πs in suit against single ∆ 
+    * THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
+
 </details>
 
 #### 2. Complete Diversity
 <details>
 
    * No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_
-      * Exception: If there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
+      * Exception: IF there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
       * Domicile = Actual Residence + Intent to Stay Indefinitely (Open Ended not necessarily permanent intent to remain)
         * Moving parties in transit are still domiciled in previous state UNTIL they reach new domicile.
       * Corporate Domicile: § 1332(c)(1)
