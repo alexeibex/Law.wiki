@@ -32,16 +32,25 @@
 4. ### Pleading
 5. ### Discovery
 
-
 # Subject Matter Jurisdiction
+`Every party needs a good theme! `
+
+
+Constitution has granted authority under Art. III §2
+-'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
+- Ambassadors, Public Ministers, Consuls
+- US Gov't is party
+- B/w a state and a citizen o
+`Necessary to get to court`
 ## Diversity Jurisdiction - § 1332
-Requirements:
+#### Requires:
 ### 1. Amount in Controversy
    * Amount > $75,000
    * π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_
    * **Aggregation** of Claims
      * IF multiple (related/unrelated) claims by same π against single ∆ THEN aggregate requested costs of claims (No aggregation between separate ∆s)
      * IF multiple πs in suit against single ∆ THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
+#### AND
 ### 2. Complete Diversity
    * No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_
       * Exception: If there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
