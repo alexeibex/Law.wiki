@@ -9,8 +9,9 @@
 ## 1.2 Jurisdiction
 * Personal Jurisdiction - The ability of a court to exercise power over a particular ∆ or item of property. 
   * Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
-  * Minimum Contacts Framework - Minimum contacts consistent with traditional notions of fair play and substantial justice _[International Shoe]_
-
+  * Minimum Contacts Framework - Minimum contacts "consistent with traditional notions of fair play and substantial justice" _[International Shoe]_
+    * General Jurisdiction
+    * Specific Jurisdiction
   * In Personam
   * In Rem
   * Quasi In Rem
