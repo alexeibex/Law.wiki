@@ -10,7 +10,7 @@
 ### 1.2.1: Personal Jurisdiction 
 The ability of a court to exercise power over a particular ∆ or item of property. 
   * Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
-  * Minimum Contacts Framework - Minimum contacts "consistent with traditional notions of fair play and substantial justice" - _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
+  * Minimum Contacts Framework - Contacts "consistent with traditional notions of fair play and substantial justice" - _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
     * General Jurisdiction
       * ∆ has substantial enough contacts with the state such that any dispute can be litigated there. - _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
     * Specific Jurisdiction
@@ -23,8 +23,14 @@ The ability of a court to exercise power over a particular ∆ or item of proper
         4. state's shared interest in substantive social policy
     * Purposeful Direction
       * Intending to sell products in the forum state. - _[J.McIntyre]_(tort claim against British manufacturer)
-  * In Rem
-  * Quasi In Rem
+    * Long-arm Statute
+      * Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)
+   * Relevant Rules of Civil Procedure
+      * Rule 4(k): PJ analysis in Federal Court
+       * IF the claim arises under state law THEN apply the state long-arm statute.
+       * IF claim arises under federal law THEN examine federal-long arm statute. IF exists THEN apply and determine if ∆ has minimum contacts with United States. 
+         * IF no PJ in any state, π may sue in any district court
+         * IF not apply state long-arm statute.
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
 ### 1.2.2: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure/_edit#subject-matter-jurisdiction)
@@ -41,9 +47,8 @@ The ability of a court to hear specific types of cases.
 4. ### Pleading
 5. ### Discovery
 
-# Subject Matter Jurisdiction
+# 3.0: Subject Matter Jurisdiction
 `Every party needs a good theme! `
-
 
 Constitution has granted authority under Art. III §2
 -'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
