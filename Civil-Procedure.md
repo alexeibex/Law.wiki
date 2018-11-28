@@ -49,16 +49,15 @@ The ability of a court to hear specific types of cases.
 
 ## 3.0: Subject Matter Jurisdiction
 `Every party needs a good theme! `
-
-Constitution has granted authority under Art. III §2
--'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
-- Ambassadors, Public Ministers, Consuls
-- US Gov't is party
-- B/w a state and a citizen of another state/country
-- 
+### 3.1: Sources:
+  * Constitution has granted authority under Art. III §2
+    * 'Arising under" (suit directly stems from Constitution, Federal Laws, or a Treaty)
+    * Ambassadors, Public Ministers, Consuls 
+    * US Gov't is party
+    * B/w a state and a citizen of another state/country
 
 `Necessary to get to court`
-### Diversity Jurisdiction - § 1332
+### 3.2: Diversity Jurisdiction - § 1332
 #### Requires:
 #### 1. Amount in Controversy
    * Amount > $75,000
@@ -77,7 +76,7 @@ Constitution has granted authority under Art. III §2
           * PPoB = "Nerve Center" 1 - HQ _Hertz_ (link)
 #### OR
 
-### Federal Question Jurisdiction - § 1331
+### 3.3: Federal Question Jurisdiction - § 1331
 "...shall have original jurisdiction of all civil actions _arising under_ Constitution, laws, or treaties of United States"
 #### 1. A sufficiently fed claim
    * Well-pleaded Complaint Rule _Mottley_
