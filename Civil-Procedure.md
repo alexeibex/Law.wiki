@@ -19,7 +19,8 @@
 
 2. ### Subject Matter Jurisdiction
 * Defined: The ability of a court to hear specific types of cases.
-  * Diversity Jurisdiction
+  * Diversity Jurisdiction §1332
+  *
   * Federal Question Jurisdiction
   * Removal Jurisdiction
   * Supplemental Jurisdiction
@@ -30,5 +31,50 @@
 
 4. ### Pleading
 5. ### Discovery
+
+
+# Subject Matter Jurisdiction
+## Diversity Jurisdiction - § 1332
+Requirements:
+### 1. Amount in Controversy
+   * Amount > $75,000
+   * π's good faith of amount claimed unless it appears a "legal certainty" that the claim is really for less than jurisdictional amount _St. Paul Mercury_
+   * **Aggregation** of Claims
+     * IF multiple (related/unrelated) claims by same π against single ∆ THEN aggregate requested costs of claims (No aggregation between separate ∆s)
+     * IF multiple πs in suit against single ∆ THEN do NOT aggregate different πs'. (At least one must be >= 75,001, unless ∆s are joint and several)
+### 2. Complete Diversity
+   * No π and ∆ may be **domiciled** from the same state at the time the suit is filed. _Strawbridge_
+      * Exception: If there is an otherwise non-diverse ∆ who has a **Federal Question** (link) or other form of SMJ.
+      * Domicile = Actual Residence + Intent to Stay Indefinitely (Open Ended not necessarily permanent intent to remain)
+        * Moving parties in transit are still domiciled in previous state UNTIL they reach new domicile.
+      * Corporate Domicile: § 1332(c)(1)
+        * Anywhere incorporated OR principle place of Business
+          * PPoB = "Nerve Center" 1 - HQ _Hertz_ (link)
+
+## Federal Question Jurisdiction - § 1331
+"...shall have original jurisdiction of all civil actions _arising under_ Constitution, laws, or treaties of United States"
+
+### 1. A sufficiently fed claim
+   * Well-pleaded Complaint Rule _Mottley_
+      * Examine the claim by π only not possible defenses/rebuttals. π must be enforcing federal right
+      * Federal issue must be part of πs minimally adequate complaint.
+   * IF Federal Claim - Holmes Creation Test
+     * "The case arises from the law that creates the cause of action"
+   * IF State Claim - Substantial Federal Issue Test _Grable Test_
+     1. Necessarily raise a federal issue - Federal Ingredient _Osborn_
+     2. Federal issue is actually disputed
+     3. Federal issue is substantial - "Importance of the issue to the federal system as a whole" _Gunn_
+        * Federal Statute must create a private right of action in order to be a substantial federal question. _Merrell Dow_
+     4. Will not disturb state/federal issue.
+### 2. Burden is on the π
+   * π must show that claim is either a federally provided private act OR includes an issue which rests on a substantial federal question
+   * ∆ cannot take a π's state claim to federal court because the counter-claim is federal.
+Notes:
+
+
+
+ 
+
+
 
 
