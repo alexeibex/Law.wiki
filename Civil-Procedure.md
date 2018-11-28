@@ -17,7 +17,7 @@
   * Quasi In Rem
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
-2. ### Subject Matter Jurisdiction
+### 2. Subject Matter Jurisdiction
 * Defined: The ability of a court to hear specific types of cases.
   * Diversity Jurisdiction §1332
   *
