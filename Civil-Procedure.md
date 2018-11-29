@@ -73,14 +73,23 @@ The ability of a court to exercise power over a particular ∆ or item of proper
      * and afford them an opportunity to be present any objections
 * Limitations on Personal Jurisdiction outlined by US Constitution & State Statutes
 
-### 1.2.2: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure#subject-matter-jurisdiction)
+###
+
+   </details>
+   <details>
+
+<summary>3.0: Subject Matter Jurisdiction Overview</summary>
+
+### 3.0: [Subject Matter Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure#subject-matter-jurisdiction)
 The ability of a court to hear specific types of cases.
   * [Diversity Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure#diversity-jurisdiction----1332)
   * [Federal Question Jurisdiction](https://github.com/alexeibex/Law/wiki/Civil-Procedure#federal-question-jurisdiction----1331)
   * Removal Jurisdiction
   * Supplemental Jurisdiction
 * Limitations on Subject Matter Jurisdiction by US Constitution & State Statutes
-    </details>
+
+   </details>
+
 
 <details>
 <summary>1.3: Venue Overview</summary>
