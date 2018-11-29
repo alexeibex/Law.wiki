@@ -27,40 +27,47 @@
 
 ### 1.2.1: Personal Jurisdiction 
 The ability of a court to exercise power over a particular ∆ or item of property. 
-   1. Territorial power Framework (**outdated**) - _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
-   2. Minimum Contacts Framework - Contacts "consistent with traditional notions of fair play and substantial justice" - _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
+   1. Territorial power Framework (**outdated**) 
 
       <details>
-         <summary>General Jurisdiction</summary>
 
-        * ∆ has substantial enough contacts with the state such that any dispute can be litigated there. - _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
+      1. Summary: Jurisdiction over persons within courts forum territory
+         1. Basis: _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
+
       </details>
 
-      <details>
-         <summary>Specific Jurisdiction</summary>
-      
-        * PJ is based on contacts related to the specific dispute and arises out of a specific cause of action.
-      </details>
+   2. Minimum Contacts Framework
+      1. Summary: Contacts "consistent with traditional notions of fair play and substantial justice" 
+         1. Basis: _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
+    
+         <details>
 
-   3. Purposeful Availment
-       <details>
-         <summary>Benefiting from state laws & protection. - _[World-Wide Volkswagen]_(Link)</summary>
+      1. General Jurisdiction
+         1. Summary: ∆ has substantial enough contacts with the state such that any dispute can be litigated there. 
+            1. Basis: _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
+      2. Specific Jurisdiction      
+         <details>
 
-         1. State's interest in adjudicating the case
-         2. π interest in convenient and effective relief
-         3. interstate's judicial system's interest in efficient resolution
-         4. state's shared interest in substantive social policy
-        </details>
+         1. Summary: PJ is based on contacts related to the specific dispute and arises out of a specific cause of action.
+           1. Basis: _Cases Needed_
+         </details>
 
-   4. Purposeful Direction
-        <details>
-          <summary>Intending to sell products in the forum state. - _[J.McIntyre]_(tort claim against British manufacturer)</summary>
+      3. Purposeful Availment
 
-        </details>
-   5. Long-arm Statute
-        <details>
-      <summary>Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)</summary>
-        </details>
+         <details>
+
+         1. Summary: Benefiting from state laws & protection. 
+         1. Basis: _[World-Wide Volkswagen]_(Link)
+
+       4. Purposeful Direction
+         1. Summary: Intending to sell products in the forum state. 
+         1. Basis: _[J.McIntyre]_(tort claim against British manufacturer)
+
+       5. Long-arm Statute
+         1. Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)
+          
+          </details>
+
    * Relevant Rules of Civil Procedure
       <details>
 
@@ -106,6 +113,11 @@ The ability of a court to hear specific types of cases.
 * Defined:
 </details>
 
+<details>
+<summary>1.6: Resolution without Trial Overview</summary>
+* Defined:
+</details>
+
 
 </details>
 
@@ -113,7 +125,15 @@ The ability of a court to hear specific types of cases.
 1. Territorial Power Framework:
    * A court cannot establish power over a ∆ outside of their physical territory - _Pennoyer_
 
+
+Purposeful Availment 
+         1. State's interest in adjudicating the case
+         2. π interest in convenient and effective relief
+         3. interstate's judicial system's interest in efficient resolution
+         4. state's shared interest in substantive social policy
+
 ## 3.0: Subject Matter Jurisdiction
+
 
 <details>
 <summary>Subject Matter Jurisdiction</summary>
@@ -181,7 +201,9 @@ The ability of a court to hear specific types of cases.
  
 </details>
 
-## Resolution without Trial
+## 6.0: Resolution without Trial
+
+<details>
 
 1. Categories of Resolution
   1. 12(b) motions
@@ -190,4 +212,5 @@ The ability of a court to hear specific types of cases.
   4. Settlement
   5. Summary Judgement
 
+</details>
 
