@@ -181,6 +181,13 @@ The ability of a court to hear specific types of cases.
  
 </details>
 
+## Resolution without Trial
 
+1. Categories of Resolution
+  1. 12(b) motions
+  2. Default
+  3. Involuntary Dismissal
+  4. Settlement
+  5. Summary Judgement
 
 
