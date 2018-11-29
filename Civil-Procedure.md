@@ -11,9 +11,9 @@
      * Sub bullets
 </details>
 
-## 1.0: Overview
+## Civil Procedure Overview
 <details>
-   <summary>1.1: Course Themes</summary>
+   <summary>1.0: Course Themes</summary>
 
    * Procedure as Policy - Procedure express the values of justice - **Fairness**
    * Procedure as Strategy - Parties use procedure to achieve their goal - **Strategy**
@@ -23,50 +23,34 @@
 
 
    <details>
-       <summary>1.2: Jurisdiction Overview</summary>
+       <summary>2.0: Personal Jurisdiction Overview</summary>
 
-### 1.2.1: Personal Jurisdiction 
-The ability of a court to exercise power over a particular ∆ or item of property. 
+### Personal Jurisdiction 
+The ability of a court to exercise power over a particular ∆ or item of property.
+  <details> 
+
    1. Territorial power Framework (**outdated**) 
-
-      <details>
-
       1. Summary: Jurisdiction over persons within courts forum territory
          1. Basis: _[Pennoyer](https://github.com/alexeibex/Law/blob/master/cases/Pennoyer)_
-
-      </details>
-
    2. Minimum Contacts Framework
       1. Summary: Contacts "consistent with traditional notions of fair play and substantial justice" 
          1. Basis: _[International Shoe](https://github.com/alexeibex/Law/blob/master/cases/International%20Shoe)_
-    
-         <details>
-
       1. General Jurisdiction
          1. Summary: ∆ has substantial enough contacts with the state such that any dispute can be litigated there. 
             1. Basis: _Goodyear(Link)_ (foreign-manufactured tires caused deaths of Americans)
       2. Specific Jurisdiction      
-         <details>
-
          1. Summary: PJ is based on contacts related to the specific dispute and arises out of a specific cause of action.
-           1. Basis: _Cases Needed_
-         </details>
-
+            1. Basis: _Cases Needed_
       3. Purposeful Availment
-
-         <details>
-
          1. Summary: Benefiting from state laws & protection. 
-         1. Basis: _[World-Wide Volkswagen]_(Link)
-
+            1. Basis: _[World-Wide Volkswagen]_(Link)
        4. Purposeful Direction
          1. Summary: Intending to sell products in the forum state. 
-         1. Basis: _[J.McIntyre]_(tort claim against British manufacturer)
-
+            1. Basis: _[J.McIntyre]_(tort claim against British manufacturer)
        5. Long-arm Statute
-         1. Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. (CASE CITATION NEEDED)
-          
-          </details>
+         1. Summary: Authorize courts within constitutional limits to exercise jurisdiction over people outside their borders. 
+            1. Basis:(CASE CITATION NEEDED)
+   </details>
 
    * Relevant Rules of Civil Procedure
       <details>
