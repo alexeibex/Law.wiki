@@ -125,18 +125,3 @@ Purposeful Availment
          3. interstate's judicial system's interest in efficient resolution
          4. state's shared interest in substantive social policy
 
-## 3.0: Subject Matter Jurisdiction
-
-## 6.0: Resolution without Trial (LINK)
-
-<details>
-
-1. Categories of Resolution
-  1. 12(b) motions
-  2. Default
-  3. Involuntary Dismissal
-  4. Settlement
-  5. Summary Judgement
-
-</details>
-
