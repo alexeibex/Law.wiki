@@ -19,5 +19,22 @@
      * **The moving party must support its motion for summary judgement**
 
 ## FRCP 56
-1. Court can grant summary judgement if there is not a genuine dispute  
+1. Court can grant summary judgement if there is not a genuine dispute as to material fact and the movant is entitled to judgement as a matter of law
+2. Parties may file within 30 days after the close of discovery.
+3. Procedures
+  1. Supporting factual assertions
+  2. Facts must be admissible
+  3. Court can consider material not cited in motion
+  4. Affidavits/declarations
+  5. Failing to properly support or address a fact
+  6. Judgement can be independent of the motions from party - Court can grant summary judgement at any time
+  7. Court can impose sanctions for bad faith affidavits/declarations
+
+## Summary Judgement - _Adickes v. S.H. Kress & Co._ (Link)
+To win a motion for summary judgement, **the moving party must show an absence of any genuine issue of fact** when the evidence is viewed in the light most favorable to the opposing party.
+
+## Summary Judgement - _Celotex Corp. v. Catrett_ (LINK)
+The movant for summary judgement bears the initial burden of production - must show there is no factual dispute
+  - IF the responding party will bear the burden of persuasion at trial, the moving party only needs to show that the record contains no evidence that the nonmovant will be able to prove an essential element of its case.
+     - The ∆ can successfully claim that the πs case is unfounded if there is no evidence in the record at that time that the π can make its case.   
      
