@@ -18,7 +18,7 @@
      * Summary Judgement tests whether a party can meet the burden of production
      * **The moving party must support its motion for summary judgement**
 
-## FRCP 56
+## Summary Judgement FRCP 56
 1. Court can grant summary judgement if there is not a genuine dispute as to material fact and the movant is entitled to judgement as a matter of law
 2. Parties may file within 30 days after the close of discovery.
 3. Procedures
