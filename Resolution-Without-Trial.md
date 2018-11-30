@@ -17,4 +17,7 @@
      * **Burden of Persuasion** The standard by which a π will have to convince a jury
      * Summary Judgement tests whether a party can meet the burden of production
      * **The moving party must support its motion for summary judgement**
+
+## FRCP 56
+1. Court can grant summary judgement if there is not a genuine dispute  
      
