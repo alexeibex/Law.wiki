@@ -102,8 +102,13 @@ The ability of a court to hear specific types of cases.
 </details>
 
 <details>
-<summary>1.5: Discovery Overview</summary>
-* Defined:
+<summary>5.0: Discovery Overview</summary>
+
+### [Discovery](https://github.com/alexeibex/Law/wiki/5.0-Discovery)
+- 5.1 What is Discoverable?
+- 5.2 Mandatory Disclosure
+- 5.3 Basic Tools for Discovery
+- 5.4 Sanctions in Discovery
 </details>
 
 <details>
