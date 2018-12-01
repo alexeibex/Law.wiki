@@ -110,11 +110,11 @@ The ability of a court to hear specific types of cases.
 <summary>6.0 Resolution Without Trial</summary>
 
 ### [Resolution Without Trial](https://github.com/alexeibex/Law/wiki/6.0-Resolution-Without-Trial)
-1. Default
-2. Involuntary Dismissal
-3. Voluntary Dismissal
-4. Settlement
-5. Summary Judgment
+- 6.1 Default
+- 6.2 Involuntary Dismissal
+- 6.3 Voluntary Dismissal
+- 6.4 Settlement
+- 6.5 Summary Judgment
 
 </details>
 
