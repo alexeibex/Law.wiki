@@ -107,8 +107,15 @@ The ability of a court to hear specific types of cases.
 </details>
 
 <details>
-<summary>1.6: Resolution without Trial Overview</summary>
-* Defined:
+<summary>6.0 Resolution Without Trial</summary>
+
+### [Resolution Without Trial](https://github.com/alexeibex/Law/wiki/6.0-Resolution-Without-Trial)
+1. Default
+2. Involuntary Dismissal
+3. Voluntary Dismissal
+4. Settlement
+5. Summary Judgment
+
 </details>
 
 
